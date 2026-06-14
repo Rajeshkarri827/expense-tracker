@@ -1,0 +1,90 @@
+.expenses-page { max-width: 900px; }
+
+.expenses-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filter-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-tab {
+  padding: 7px 14px;
+  border-radius: 99px;
+  border: 1px solid #1e2130;
+  background: #13151f;
+  color: #8892a4;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.filter-tab:hover { color: #f1f1f1; border-color: #3b82f6; }
+.filter-tab.active { background: #1e2d4d; color: #3b82f6; border-color: #3b82f6; }
+
+.total-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #8892a4;
+}
+
+.expenses-list {
+  background: #13151f;
+  border: 1px solid #1e2130;
+  border-radius: 14px;
+  padding: 8px 24px;
+}
+
+.expense-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid #1e2130;
+}
+
+.expense-row:last-child { border-bottom: none; }
+
+.expense-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 99px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.expense-name { font-size: 14px; font-weight: 500; color: #f1f1f1; }
+.expense-date { font-size: 12px; color: #8892a4; margin-top: 2px; }
+
+.expense-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.expense-amount { font-size: 15px; font-weight: 700; color: #f1f1f1; }
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #2e3248;
+  font-size: 14px;
+  transition: color 0.2s;
+  padding: 4px 6px;
+}
+
+.delete-btn:hover { color: #ef4444; }
+.empty { color: #8892a4; font-size: 14px; padding: 24px 0; }
